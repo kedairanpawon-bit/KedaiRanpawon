@@ -1,0 +1,42 @@
+/.phpunit.cache
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
+
+# Environment dan rahasia lokal
+/.env*
+/auth.json
+*.pem
+*.p12
+*.pfx
+
+# Log lokal
+/storage/logs/*
+!/.env.example
+
+# Database backup dan database lokal
+/database/*.sql
+/database/*.sqlite
+*.sql.gz
+
+# File backup
+*.bak
+*.backup
+
+# File log
+*.log
